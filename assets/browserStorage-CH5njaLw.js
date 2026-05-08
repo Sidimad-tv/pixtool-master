@@ -1,0 +1,1 @@
+const t=()=>{if("undefined"==typeof window)return null;try{return window.localStorage}catch{return null}},r=(r,n)=>{const e=t();if(!e)return n;try{const t=e.getItem(r);return t?JSON.parse(t):n}catch{return n}},n=(r,n)=>{const e=t();if(!e)return!1;try{return e.setItem(r,JSON.stringify(n)),!0}catch{return!1}};export{r,n as w};

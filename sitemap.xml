@@ -1,0 +1,1347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.pixtool.in/</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/og-image.webp</image:loc>
+      <image:title>PixTool - All-in-one Free Online Productivity Suite</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/image-tools</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/professional-online-image-studio.webp</image:loc>
+      <image:title>PixTool Image Studio Hub</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/pdf-tools</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/secure-pdf-management-suite.webp</image:loc>
+      <image:title>PixTool PDF Expert Suite</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/utility-tools</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/utility-tools-hub.webp</image:loc>
+      <image:title>PixTool Utility Suite</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/ai-tools</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/home.webp</image:loc>
+      <image:title>PixTool AI Tools Hub</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/math-tools</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Math &amp; Scientific Hub</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/productivity-tools</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Productivity Suite Hub</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/math-tools/scientific-calculator</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/utility-tools-hub.webp</image:loc>
+      <image:title>PixTool Scientific Calculator - High-Precision Algebraic Engine</image:title>
+      <image:caption>High-precision algebraic engine for complex engineering and scientific computations.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/math-tools/graph-visualizer</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/utility-tools-hub.webp</image:loc>
+      <image:title>PixTool Graph Visualizer - Interactive Functional Plotting</image:title>
+      <image:caption>Interactive functional plotting engine for 2D and 3D mathematical visualizations.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/math-tools/matrix-solver</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/utility-tools-hub.webp</image:loc>
+      <image:title>PixTool Matrix Solver - Linear Algebra Studio with Step-by-Step Logic</image:title>
+      <image:caption>Professional linear algebra studio for matrix inversion, determinants, and rank calculations with high-precision rational arithmetic.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/math-tools/statistics-visualizer</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Data Visualizer - Statistical Charting Studio with PNG Exports</image:title>
+      <image:caption>Transform raw data into high-authority statistical charts and professional visualizations with zero server-side exposure.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/math-tools/equation-solver</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Equation Solver - Root Finding Engine with Variable Isolation</image:title>
+      <image:caption>Instant root finding and algebraic simplification for linear and quadratic equations with step-by-step logic.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/math-tools/unit-circle</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/utility-tools-hub.webp</image:loc>
+      <image:title>PixTool Unit Circle - Trigonometry Visualizer with Quadrant Analysis</image:title>
+      <image:caption>Interactive trigonometry visualizer for understanding sines, cosines, and angle rotations with real-time coordinate mapping.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/math-tools/financial-calculator</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/utility-tools-hub.webp</image:loc>
+      <image:title>PixTool Finance Architect - Business Logic Engine with Amortization Tables</image:title>
+      <image:caption>Professional financial suite for TVM, Loan amortization, and ROI analysis with zero server tracking.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/math-tools/number-theory</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/utility-tools-hub.webp</image:loc>
+      <image:title>PixTool Number Theory Forge - Prime Factorization and GCD Analysis</image:title>
+      <image:caption>Analyze number properties including prime factorization, GCD, and modular arithmetic with high-authority logic.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/math-tools/fraction-calculator</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/utility-tools-hub.webp</image:loc>
+      <image:title>PixTool Fraction Pro - Precision Arithmetic with Mixed Number Support</image:title>
+      <image:caption>Precise fractional arithmetic with simplified results and step-by-step logic for educational mastery.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/math-tools/vector-calculator</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Vector Forge - 3D Magnitude Calculator</image:title>
+      <image:caption>Calculate dot products, cross products, and magnitudes with 3D vector visualization.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/image-tools/resize</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/best-online-image-resizer-tool.webp</image:loc>
+      <image:title>PixTool Professional Image Resizer 2026 - High-Fidelity Scaling</image:title>
+      <image:caption>The #1 professional image resizer online. Scale photos to exact dimensions or percentages with 100% privacy and no quality loss. Optimized for 4K.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/image-tools/crop</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/professional-image-cropper-online.webp</image:loc>
+      <image:title>PixTool Image Cropper - Pixel-Perfect Aspect Ratio Selection</image:title>
+      <image:caption>Precision cropping for any aspect ratio. Optimized for social media posts, thumbnails, and profile pictures.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/image-tools/rotate</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/free-online-image-rotator.webp</image:loc>
+      <image:title>PixTool Image Rotator - Precise 90/180 Degree Orientation Restoration</image:title>
+      <image:caption>Fix photo orientation instantly. Rotate clockwise, anti-clockwise, or flip images with industrial-grade precision and zero server-side exposure.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/image-tools/compress</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/high-quality-image-compressor-online.webp</image:loc>
+      <image:title>PixTool Image Compressor - Professional LSI-based Size Optimization</image:title>
+      <image:caption>Intelligent high-velocity image compression. Shield your web performance by reducing file sizes by up to 80% while retaining original visual authority.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/image-tools/convert</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/online-image-format-converter-webp-png-jpg.webp</image:loc>
+      <image:title>PixTool Image Converter - Professional Format Migration Engine</image:title>
+      <image:caption>The definitive high-authority image converter. Seamlessly transition between JPEG, PNG, WebP, and GIF with industrial precision and zero data leakage.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/image-tools/watermark</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/add-watermark-to-photos-online-free.webp</image:loc>
+      <image:title>PixTool Asset Shield - Professional IP Protection and Branding</image:title>
+      <image:caption>Add custom high-authority text watermarks to protect your intellectual property. Professional branding with adjustable opacity and surgical positioning.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/image-tools/flip</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/flip-and-mirror-images-online-instantly.webp</image:loc>
+      <image:title>PixTool Mirror Forge - Instant Symmetry and Orientation Correction</image:title>
+      <image:caption>Flip images horizontally or vertically instantly. Correct selfie orientation and create stunning mirror effects with one-click browser-native logic.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/image-tools/grayscale</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/convert-image-to-grayscale-online.webp</image:loc>
+      <image:title>PixTool Monochrome Studio - Professional Black &amp; White filtration</image:title>
+      <image:caption>Transform color images into high-authority black &amp; white, sepia, or vintage masterpieces with professional artistic filters.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/image-tools/image-to-pdf</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/secure-pdf-management-suite.webp</image:loc>
+      <image:title>PixTool Portfolio Builder - High-Res Image to PDF creation</image:title>
+      <image:caption>Assemble your image collection into a single, high-authority PDF document. Perfect for professional portfolios, scanned documents, and photo reports.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/image-tools/remove-background</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/professional-online-image-studio.webp</image:loc>
+      <image:title>PixTool AI Transparency Studio - Automatic Background Extraction</image:title>
+      <image:caption>Isolate subjects and remove backgrounds instantly with AI. High-authority object extraction for e-commerce, graphics, and social branding.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/pdf-tools/merge</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/fast-pdf-merger-no-upload-pixtool.webp</image:loc>
+      <image:title>PixTool PDF Merger - Industrial-Grade Document Consolidation</image:title>
+      <image:caption>Combine multiple PDF documents into a single high-authority file. Maintain original formatting, bookmarks, and structural integrity with browser-native precision.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/pdf-tools/split</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/split-pdf-pages-online-securely.webp</image:loc>
+      <image:title>PixTool PDF Slicer - Precision Page Extraction Interface</image:title>
+      <image:caption>Extract specific pages or split large PDFs into independent documents. Surgical precision for selective document distribution without quality loss.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/pdf-tools/compress</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/optimize-pdf-file-size-online.webp</image:loc>
+      <image:title>PixTool PDF Compressor - High-LSI Size Optimization engine</image:title>
+      <image:caption>Reduce PDF file size by up to 90% while maintaining professional readability. Optimize documents for email attachments and web hosting with zero data retention.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/pdf-tools/convert</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/convert-pdf-to-images-online-high-res.webp</image:loc>
+      <image:title>PixTool PDF Converter - Multi-Format Document Migration</image:title>
+      <image:caption>Transform PDF documents into high-resolution images or vice versa. High-fidelity conversion between PDF, JPG, and PNG with zero data leakage.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/pdf-tools/protect</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/secure-pdf-with-password-online.webp</image:loc>
+      <image:title>PixTool PDF Vault - Enterprise-Grade Document Encryption</image:title>
+      <image:caption>Secure your PDF documents with industrial-grade AES-256 encryption. Control access with custom passwords and permission restrictions.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/pdf-tools/watermark</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/add-text-watermark-to-pdf-online.webp</image:loc>
+      <image:title>PixTool PDF Watermark - Document Branding and Security</image:title>
+      <image:caption>Add professional text watermarks across all PDF pages. Protect your intellectual property with customizable &quot;DRAFT,&quot; &quot;CONFIDENTIAL,&quot; or brand-specific overlays.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/pdf-tools/reorder</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/reorder-pdf-pages-online-free.webp</image:loc>
+      <image:title>PixTool PDF Reorder - Visual Page Management</image:title>
+      <image:caption>Rearrange, delete, and organize PDF pages with an intuitive visual drag-and-drop interface. Perfect your document structure in seconds.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/pdf-tools/unlock</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/secure-pdf-with-password-online.webp</image:loc>
+      <image:title>PixTool PDF Unlocker - Document Freedom Suite</image:title>
+      <image:caption>Remove passwords and restrictions from your PDF files. Regain access to copying, printing, and editing features in seconds.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/pdf-tools/ocr</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/secure-pdf-management-suite.webp</image:loc>
+      <image:title>PixTool PDF OCR - AI Text Recognition Studio</image:title>
+      <image:caption>Transform scanned PDFs and images into searchable, selectable, and editable documents. High-accuracy on-device text recognition powered by advanced AI.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/temp-mail</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/disposable-temporary-email-generator.webp</image:loc>
+      <image:title>PixTool Secure Temp Mail 2026 - Instant Anonymous Disposable Email</image:title>
+      <image:caption>The PixTool Temp Mail service is a high-authority privacy utility engineered for secure, anonymous communication in an era of aggressive data harvesting. Unlike standard disposable services, our studio provides a zero-upload &apos;Privacy-First&apos; inbox experience. All temporary addresses are generated using high-reputation domains to ensure maximum deliverability for OTPs and trial signups.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/temp-mail/10-minute-mail</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/10-minute-mail-free-disposable-inbox.webp</image:loc>
+      <image:title>PixTool 10 Minute Mail - Secure Expiring Inbox for Rapid Verification</image:title>
+      <image:caption>Create a high-authority disposable inbox that automatically self-destructs in 10 minutes. Absolute zero-log privacy engineered for quick verification codes and high-stakes privacy signing.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/temp-mail/change-email</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/change-temporary-email-address-online.webp</image:loc>
+      <image:title>PixTool Identity Switch - Instant Temporary Email Rotation Studio</image:title>
+      <image:caption>Generate a new high-authority temporary email address instantly. Rotate identities to bypass rate limits and maintain a clean digital footprint across multiple platforms.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/temp-mail/fake-email</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/disposable-temporary-email-generator.webp</image:loc>
+      <image:title>PixTool Fake Email Generator - Create Anonymous Burner Inboxes Free</image:title>
+      <image:caption>Generate high-quality fake email addresses for testing, registration, and privacy. Secure, anonymous, and completely browser-controlled burner inboxes.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/temp-mail/disposable-email</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/disposable-temporary-email-generator.webp</image:loc>
+      <image:title>PixTool Disposable Email Address - Secure One-Time Burner Inbox Free</image:title>
+      <image:caption>Create a secure, one-time disposable email address instantly. Perfect for protecting your primary inbox from marketing spam and trackers during one-off signups.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/temp-mail/throwaway-email</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/disposable-temporary-email-generator.webp</image:loc>
+      <image:title>PixTool Throwaway Email Inbox - Instant Secure Temporary Mail 2026</image:title>
+      <image:caption>Get an instant throwaway email inbox for secure and anonymous communication. Bypassing registration forms and protecting your privacy has never been easier.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/typing-test</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/professional-typing-speed-test-online.webp</image:loc>
+      <image:title>PixTool Typing Master - Professional WPM and Accuracy Diagnostics Studio</image:title>
+      <image:caption>Achieve professional-grade typing speed with our industrial typing studio. Track WPM, accuracy, and detailed error analysis with high-fidelity analytics.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/qr-scanner</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/fast-online-qr-code-scanner-browser.webp</image:loc>
+      <image:title>PixTool Universal QR Scanner - Pro-Level Flash Decoding and Browser-Native Upload</image:title>
+      <image:caption>The definitive high-authority QR decoding studio. Scan from live camera feeds or upload high-resolution images instantly across all device architectures. No app required, 100% private.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/qr-generator</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/best-free-qr-code-generator-online.webp</image:loc>
+      <image:title>PixTool Professional QR Generator - Custom Branded QR Codes</image:title>
+      <image:caption>Professional ISO-standard QR code generator engineered for high-fidelity marketing and localized data sovereignty. PixTool generates QR codes entirely within your browser&apos;s local sandbox, ensuring your URLs, credentials, and WiFi passwords never leave your machine or persist on a server.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/identity-forge</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/generate-fake-email-for-testing.webp</image:loc>
+      <image:title>PixTool Identity Forge - Secure Fake Email Persona Generator</image:title>
+      <image:caption>Generate a high-authority fake email identity for deep-layer privacy and industrial testing. Shield your primary digital footprint by using localized identity tokens that stay 100% private.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/burner-inbox</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/burner-email-address-generator-privacy.webp</image:loc>
+      <image:title>PixTool Burner Inbox - Secure One-Time Disposable Email Studio</image:title>
+      <image:caption>Create a one-time burner email identity for anonymous signups and high-velocity privacy protection. Engineered to bypass standard spam-traps and maintain localized anonymity.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/ghost-inbox</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/throwaway-email-inbox-online-free.webp</image:loc>
+      <image:title>PixTool Ghost Inbox - High-Velocity Secure Ephemeral Storage</image:title>
+      <image:caption>A high-velocity throwaway inbox engineered for temporary, zero-trace communication. Designed for high-stakes privacy where data persistence is a security liability.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/code-diff</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/all-in-one-web-utility-toolbox.webp</image:loc>
+      <image:title>PixTool Code Diff - Professional Line-by-Line Comparison</image:title>
+      <image:caption>Compare two code blocks line-by-line with industrial-grade precision. Generate unified patches and identify drift instantly without uploading proprietary logic.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/json-formatter</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/all-in-one-web-utility-toolbox.webp</image:loc>
+      <image:title>PixTool JSON Formatter - Syntax Highlighting and Local Validation</image:title>
+      <image:caption>Format, validate, and minify JSON data instantly. A professional developer utility with zero server tracking and industrial-grade syntax audit.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/unit-converter</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/all-in-one-web-utility-toolbox.webp</image:loc>
+      <image:title>PixTool Unit Converter - Scientific Precision Conversion Utility</image:title>
+      <image:caption>Convert between Length, Weight, Temperature, and Volume units instantly with scientific precision and architectural accuracy.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/password-generator</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/all-in-one-web-utility-toolbox.webp</image:loc>
+      <image:title>PixTool Password Generator - Cryptographically Secure Entropy-based Keys</image:title>
+      <image:caption>Generate secure, high-entropy random passwords with custom requirements. 100% private and cryptographically secure without server logs.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/ai-tools/chat</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Deep Mind - High-Authority General Intelligence Assistant</image:title>
+      <image:caption>Access non-linear intelligence for complex problem-solving, rapid knowledge synthesis, and professional consulting.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/ai-tools/content-generator</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Content Forge - High-Authority Writing Studio with AI</image:title>
+      <image:caption>Architect high-authority blog posts, viral scripts, and professional articles with linguistic precision.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/ai-tools/grammar-fixer</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Grammar Architect - Professional Proofreading Studio for Business</image:title>
+      <image:caption>Achieve linguistic perfection. Our AI analyzes your text for grammar, spelling, and professional semantic flow.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/ai-tools/resume-generator</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Resume Architect - Professional Career Builder for 2026</image:title>
+      <image:caption>Build a career-winning, ATS-friendly resume through an interactive AI interview process and career-mapping.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/ai-tools/coding-chat</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Code Intelligence - Pro Developer AI Assistant with 20+ languages</image:title>
+      <image:caption>Your 24/7 senior developer. Write, debug, and refactor code across 20+ languages with high-authority logic.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/ai-tools/email-writer</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Professional Correspondence - Business Communication</image:title>
+      <image:caption>Draft high-conversion professional emails and persuasive follow-ups tailored to any scenario.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/ai-tools/ad-copy-generator</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Marketing Pulse - Performance Copy Engine</image:title>
+      <image:caption>Generate high-performance marketing copy optimized for Google, Meta, and LinkedIn.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/ai-tools/caption-generator</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Social Pulse - Social Media Viral Engine</image:title>
+      <image:caption>Scale your reach with viral, platform-optimized captions for Instagram, TikTok, and X.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/ai-tools/paraphraser</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Nuance Engine - Advanced Stylistic Transformation</image:title>
+      <image:caption>Transform your writing. Effortlessly rephrase content to improve flow and authority.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/ai-tools/summarizer</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Intelligence Distiller - Document Intelligence and Summarization</image:title>
+      <image:caption>Cut through the noise. Condense massive documents into actionable, high-level intelligence summaries instantly.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/ai-tools/translator</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Linguist Intelligence - Accurate Translation</image:title>
+      <image:caption>Break language barriers with context-aware translations in over 50 global languages.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/ai-tools/keyword-generator</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool SEO Architect - Search Ranking Dominance</image:title>
+      <image:caption>Unlock search dominance. Generate high-intent keywords and semantic tags to boost rankings.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/ai-tools/hashtag-generator</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Viral Density - Algorithm Optimization</image:title>
+      <image:caption>Find high-velocity hashtags for your niche. Beat the algorithms and expand your footprint.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/ai-tools/story-generator</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Narrative Forge - Literary Architecture Partner</image:title>
+      <image:caption>Forge captivating fictional worlds, complex plot arcs, and deep character development.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/productivity-tools/todo</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Todo List - Private Task Management with Local Persistence</image:title>
+      <image:caption>High-performance task management with priorities, categories, and browser-native persistence for deep work optimization.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/productivity-tools/kanban</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Kanban Board - Visual Workflow Management Studio</image:title>
+      <image:caption>Professional drag-and-drop board for visual project tracking with local-first persistence and zero server-side exposure.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/productivity-tools/notepad</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Notepad - Secure Markdown Editor with Syntax Highlighting</image:title>
+      <image:caption>Focus-built markdown editor with syntax highlighting, auto-save, and instant local exports for secure drafting.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/productivity-tools/drawing-board</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Drawing Board - Digital Sketching Studio</image:title>
+      <image:caption>Full-featured digital canvas for sketching, wireframing, and creative design directly in your browser.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/productivity-tools/file-manager</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool File Manager - Local Storage Explorer and Organization Studio</image:title>
+      <image:caption>Browser-native file manager for secure local storage and organization of virtual files in a zero-knowledge environment.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/productivity-tools/pomodoro</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Pomodoro Timer - Scientific Deep Work Focus Tool</image:title>
+      <image:caption>Aesthetic Pomodoro timer engine designed to boost deep work through scientifically proven neuro-focus intervals.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/productivity-tools/sticky-notes</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Sticky Notes - Digital Brainstorming Board with Grouping Logic</image:title>
+      <image:caption>Digital brainstorming board with auto-save and spatial grouping logic for organizing chaotic ideas.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/productivity-tools/habit-tracker</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Habit Tracker - Daily Routine Manager with Streak Logic</image:title>
+      <image:caption>Advanced consistency builder with daily streak logic, progress charts, and private on-device storage.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/top-10-ai-productivity-tools-2026</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>Top 10 AI Productivity Tools 2026: Automating Your Workflow</image:title>
+      <image:caption>Discover the top 10 AI productivity tools for 2026 that can revolutionize your workflow. From content generation to task automation, learn how these tools can save you hours each week.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/open-source-ai-models-vs-proprietary-apis-2026</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>Open Source AI Models vs Proprietary APIs in 2026</image:title>
+      <image:caption>In-depth comparison of open source AI models like Llama 4 and proprietary APIs like GPT-5. Understand the pros, cons, costs, and best use cases for each in 2026.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/claude-vs-gpt-vs-gemini-2026</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/blog/claude-vs-gpt-vs-gemini.webp</image:loc>
+      <image:title>🤖 Claude vs ChatGPT vs Gemini: 2026 LLM Showdown - Which AI Wins?</image:title>
+      <image:caption>Epic AI battle! We tested Claude 4.5, GPT-5 &amp; Gemini 3 Pro head-to-head. See which LLM dominates for coding, writing, analysis. Complete benchmarks &amp; recommendations inside.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/maximizing-productivity-pixtool-ai</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/blog/pixtool-ai-workflow.webp</image:loc>
+      <image:title>⚡ 80% Productivity Boost: Master PixTool AI Workflow [Pro Guide]</image:title>
+      <image:caption>The master guide to building a high-authority AI-powered workspace in 2026. Learn how to use PixTool&apos;s local-first AI Studio to automate content, resumes, and code while maintaining 100% data privacy. Step-by-step efficiency workflows for professionals.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/future-of-ai-productivity</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>🚀 Future of AI Productivity 2026: Edge AI Guide - Privacy Without Compromise</image:title>
+      <image:caption>How Edge AI in your browser eliminates cloud privacy concerns while boosting productivity 10x. Local image compression, PDF processing &amp; more without upload risk.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/browser-based-privacy</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>🔐 Browser-Based Tools = Zero Privacy Risk [2026 Security Guide]</image:title>
+      <image:caption>Why uploading PDFs to cloud tools is dangerous? Local browser processing = zero data risk. Complete guide to privacy-first alternatives with zero compromise on features.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/pixtool-inspired-by-toolpix</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/professional-online-image-studio.webp</image:loc>
+      <image:title>🎉 PixTool vs ToolPix: Everything About Our New Privacy-First Suite [2026]</image:title>
+      <image:caption>Introducing PixTool - the sister suite to ToolPix built for privacy-conscious creators. Local tools, zero uploads, 121+ utilities. Full comparison &amp; feature guide.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/resize-images-social-media-2026</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/best-online-image-resizer-tool.webp</image:loc>
+      <image:title>📱 Perfect Social Media Image Sizes 2026: Instagram, Facebook, X, LinkedIn &amp; TikTok Exact Dimensions</image:title>
+      <image:caption>Complete guide with exact pixel dimensions for all platforms. Free online resizer tool included. Stop guessing – use this definitive size reference.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/best-free-pdf-tools-online-2026</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/secure-pdf-management-suite.webp</image:loc>
+      <image:title>🔓 Best Free PDF Tools 2026 - Merge, Split, Compress WITHOUT Cloud Upload</image:title>
+      <image:caption>Local browser-based PDF tools that never touch the cloud. Compare CloudConvert alternatives. Merge, split, compress, convert securely. 100% free forever.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/image-compression-lossless-vs-lossy-2026</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/high-quality-image-compressor-online.webp</image:loc>
+      <image:title>🗜️ Image Compression 101: Lossless vs Lossy - Reduce Size 80% Without Quality Loss</image:title>
+      <image:caption>Master lossless &amp; lossy compression. Cut image sizes by 80% without visible degradation. WebP vs JPEG vs PNG guide. Boost site speed with 1 click.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/pdf-security-101-passwords-encryption-sharing</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/secure-pdf-with-password-online.webp</image:loc>
+      <image:title>🔐 PDF Security 101: Passwords, Encryption &amp; Safe Sharing for 2026</image:title>
+      <image:caption>Protect sensitive PDFs with AES encryption, watermarking, and secure sharing workflows. Learn the safest local-first document security practices for 2026.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/qr-static-vs-dynamic-2026</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/best-free-qr-code-generator-online.webp</image:loc>
+      <image:title>📲 Static vs Dynamic QR Codes 2026: Which One Should You Use?</image:title>
+      <image:caption>Compare static and dynamic QR codes, learn when each wins, and choose the best option for privacy, tracking, and long-term reliability.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/how-to-convert-pdf-to-word-free-2026</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/convert-pdf-to-images-online-high-res.webp</image:loc>
+      <image:title>📝 Convert PDF to Word Free 2026: Keep Tables, Fonts &amp; Formatting Intact</image:title>
+      <image:caption>Convert PDF to Word without wrecking layouts. Preserve tables, fonts, and formatting with the best free local-first workflow.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/best-image-format-webp-avif-jpeg-2026</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/online-image-format-converter-webp-png-jpg.webp</image:loc>
+      <image:title>🎯 WebP vs AVIF vs JPEG 2026: Best Image Format for Web Performance &amp; SEO</image:title>
+      <image:caption>WebP beats JPEG by 30% smaller size. AVIF crushes WebP by 50%. Compare all formats for speed, browser support, compression. Which format wins in 2026?</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/secure-temp-mail-business-privacy-2026</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/burner-email-address-generator-privacy.webp</image:loc>
+      <image:title>📧 Secure Temporary Email Strategy: Stop Spam, Phishing &amp; Data Scraping</image:title>
+      <image:caption>Protect your business from spam and phishing with disposable inbox workflows. Build a company-wide temp mail policy that keeps inboxes clean.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/advanced-qr-code-marketing-2026</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/best-free-qr-code-generator-online.webp</image:loc>
+      <image:title>📊 Advanced QR Code Marketing 2026: 3x Conversion Rates with Smart Offline-to-Online Strategy</image:title>
+      <image:caption>The ultimate QR code strategy guide. Psychology of scans, design best practices, analytics, and real case studies showing 300% conversion increases. Free QR generator included.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/how-to-bypass-email-spam-2026-guide</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/disposable-temporary-email-generator.webp</image:loc>
+      <image:title>How to Bypass Email Spam: The 2026 Guide to Temporary Inboxes</image:title>
+      <image:caption>Tired of marketing emails clogging your primary inbox? Learn the definitive strategy to use professional temporary email tools to stay anonymous, bypass paywalls, and remain 100% spam-free.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/ultimate-pdf-toolkit-merge-split-compress</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/secure-pdf-management-suite.webp</image:loc>
+      <image:title>📦 Ultimate PDF Toolkit 2026: Merge, Split &amp; Compress Like a Pro</image:title>
+      <image:caption>Handle large PDFs locally, bypass attachment limits, and reorganize documents instantly with the safest workflow for 2026.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/privacy-first-why-pixtool-safest-studio</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>🛡️ Why PixTool is the Safest Browser-Based Studio in 2026</image:title>
+      <image:caption>See how zero-upload tools and WebAssembly keep files on your device. Learn why local processing is the future of private productivity.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/building-pixtool-journey</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>🚀 Building PixTool: SEO, Product &amp; Privacy Lessons from Year One</image:title>
+      <image:caption>A behind-the-scenes look at the product decisions, SEO wins, and mistakes that shaped a browser-first utility suite.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/top-ai-trends-2026-productivity-tools</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/professional-online-image-studio.webp</image:loc>
+      <image:title>🤖 Top 5 AI Trends Reshaping Productivity in 2026</image:title>
+      <image:caption>From multimodal copilots to on-device AI, these are the trends changing how teams create, edit, and automate work in 2026.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/anthropic-new-claude-model-2026</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/blog/anthropic-says-testing-mythos-powerful-new-ai-model.webp</image:loc>
+      <image:title>Anthropic&apos;s New Claude Model Points to the Next Leap in AI Reasoning</image:title>
+      <image:caption>A reported early-access Claude model suggests Anthropic is pushing reasoning, coding, and cybersecurity further. Here is what the leak and the company response actually mean.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/gpt-5-gemini-3-claude-4-5-model-comparison-2026</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/all-in-one-web-utility-toolbox.webp</image:loc>
+      <image:title>⚔️ GPT-5 vs Gemini 3 vs Claude 4.5: Best AI Model for 2026?</image:title>
+      <image:caption>Compare the leading AI models in 2026 across coding, writing, context, and cost to find the best fit for real workflows.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/rise-of-agentic-ai-in-software-development-2026</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>🧠 From Assistants to Agents: The Rise of Agentic AI in Software Development</image:title>
+      <image:caption>Agentic AI is shifting software teams from prompt help to autonomous execution loops. See what to adopt now and what to avoid.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/how-to-create-fake-email-with-password</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>How to Create Fake Email with Password: Complete Guide for Testing and Privacy</image:title>
+      <image:caption>Learn how to generate fake email addresses with passwords instantly. Perfect for testing, signups, and protecting your privacy online. Step-by-step guide with best practices.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/best-online-qr-code-scanners-free-2026</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>Best Online QR Code Scanners Free in 2026: Scan QR Codes Instantly</image:title>
+      <image:caption>Discover the best free online QR code scanners for 2026. Scan QR codes from camera, images, or photos without downloading apps. Compare features, speed, and privacy.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog/agentic-ai-software-development-2026</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>The Rise of Agentic AI in Software Development 2026: From Copilots to Autonomous Builders</image:title>
+      <image:caption>Explore how Agentic AI is transforming the software lifecycle from passive code completion to autonomous problem-solving and self-healing systems.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/about</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/founder</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/developer</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/services</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/products</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/privacy-policy</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/terms-of-service</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/contact</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/faq</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/refund-policy</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/cookie-policy</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/blog</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/testimonials</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/documentation</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/sitemap</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/status</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/news</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/careers</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/case-studies</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/support-us</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/promotions</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/hire-me</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/showcase</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.pixtool.in/thank-you</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://www.pixtool.in/screenshots/pixtool-all-in-one-productivity-suite.webp</image:loc>
+      <image:title>PixTool Interface</image:title>
+    </image:image>
+  </url>
+</urlset>
