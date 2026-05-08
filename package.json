@@ -2,6 +2,7 @@
   "name": "pixtool",
   "private": true,
   "version": "1.1.0",
+  "homepage": "https://Sidimad-tv.github.io/pixtool-master",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -9,6 +10,7 @@
     "generate:sitemap": "node scripts/generate-sitemap.js",
     "prebuild": "npm run generate:llms && npm run generate:sitemap",
     "build": "vite build",
+    "build:gh-pages": "cross-env VITE_BASE=/pixtool-master/ npm run build",
     "prerender": "node scripts/prerender.js",
     "validate": "node scripts/validate-build.js",
     "deploy": "npm run build && npm run validate",
@@ -20,7 +22,9 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "screenshots": "node scripts/generate-screenshots.js",
-    "postbuild": "if [ -n \"$SKIP_PRERENDER\" ] || [ -n \"$CF_PAGES\" ] || [ -n \"$NETLIFY\" ]; then echo \"Skipping prerender (CI/Environment check)\"; else node scripts/prerender.js; fi"
+    "predeploy": "npm run build:gh-pages",
+    "deploy": "gh-pages -d dist",
+    "postbuild": "node scripts/postbuild.cjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.99.3",
@@ -47,6 +51,8 @@
     "eslint-plugin-react-hooks": "^7.0.1",
     "eslint-plugin-react-refresh": "^0.4.26",
     "globals": "^16.5.0",
+    "cross-env": "^7.0.3",
+    "gh-pages": "^5.0.0",
     "puppeteer": "^24.40.0",
     "sharp": "^0.34.5",
     "supabase": "^2.91.0",

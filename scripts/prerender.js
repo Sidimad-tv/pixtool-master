@@ -9,7 +9,7 @@ import { posts } from '../src/data/posts.js';
 const __filename = fileURLToPath(import.meta.url);
 void __filename;
 
-const PORT = 5174;
+const PORT = 0;
 const DIST_DIR = path.join(process.cwd(), 'dist');
 
 const staticRoutes = [
@@ -115,7 +115,9 @@ async function prerender() {
   });
 
   server.listen(PORT, async () => {
-    console.log(`📡 Temporary server running at http://localhost:${PORT}`);
+    const address = server.address();
+    const actualPort = address && typeof address === 'object' ? address.port : PORT;
+    console.log(`📡 Temporary server running at http://localhost:${actualPort}`);
 
     let browser;
     try {
@@ -133,7 +135,7 @@ async function prerender() {
     const failedRoutes = [];
 
     for (const route of routes) {
-      const url = `http://localhost:${PORT}${route}`;
+      const url = `http://localhost:${actualPort}${route}`;
       console.log(`🧶 Prerendering: ${route}`);
       let page;
 
